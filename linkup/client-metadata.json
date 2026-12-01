@@ -1,0 +1,12 @@
+{
+     "client_id": "https://j-frances.github.io/linkup/client-metadata.json",
+     "client_name": "linkUP",
+     "client_uri": "https://j-frances.github.io/linkup/",
+     "application_type": "native",
+     "grant_types": ["authorization_code", "refresh_token"],
+     "response_types": ["code"],
+     "redirect_uris": ["io.github.j-frances:/oauth/bluesky"],
+     "scope": "atproto",
+     "token_endpoint_auth_method": "none",
+     "dpop_bound_access_tokens": true
+   }
